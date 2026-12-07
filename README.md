@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=mod-pvp-ranks)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=mod-pvp-ranks)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=mod-pvp-ranks)
 <!-- links:end -->
 
 An [AzerothCore](https://www.azerothcore.org/) module (WotLK 3.3.5a) that adds a seasonal,
@@ -59,6 +60,8 @@ season number - bump it to start a new one).
 
 Clone into your AzerothCore `modules/` directory and rebuild the worldserver. The module
 creates its own database tables automatically on first startup - no SQL files to apply.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mod-pvp-ranks).
 
 ## License
 
